@@ -42,7 +42,7 @@ Hola! Soy obijuan, y en este **microtutorial** comenzamos el curso sobre **Elect
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
 
 ## Licencia
 
